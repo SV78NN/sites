@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-active="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,6 +29,11 @@ header{position:sticky;top:0;z-index:10;background:rgba(247,243,238,.92);backdro
 .lang button{border:0;background:transparent;padding:6px 11px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--muted)}
 .lang button.on{background:var(--ink);color:#fff}
 .hero{padding:64px 0 44px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:center}
+.quote-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.quote-card blockquote{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.4}
+.quote-card .who{margin-top:14px;color:var(--muted);font-size:14px}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.quote-card{display:none}}
 .eyebrow{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
 h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:0 0 18px;font-family:Georgia,"Times New Roman",serif;font-weight:600}
 .lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:720px;margin:0 0 26px}
@@ -66,9 +71,7 @@ h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(2
 .faq p{margin:10px 0 0;color:var(--muted)}
 footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-[data-lang]{display:none}
-html[data-active="ru"] [data-lang="ru"],html[data-active="es"] [data-lang="es"]{display:revert}
-html[data-active="ru"] .wrap[data-lang="ru"],html[data-active="es"] .wrap[data-lang="es"]{display:block}
+html[data-active="ru"] [data-lang="es"],html[data-active="es"] [data-lang="ru"]{display:none !important}
 @media(max-width:640px){.nav-links{display:none}.hero{padding:40px 0 32px}}
 </style>
 </head>
@@ -98,7 +101,8 @@ html[data-active="ru"] .wrap[data-lang="ru"],html[data-active="es"] .wrap[data-l
 
 <main>
   <div class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+    <div>
       <span class="eyebrow" data-lang="ru">Валенсия · очно и онлайн</span>
       <span class="eyebrow" data-lang="es">Valencia · presencial y online</span>
       <h1 data-lang="ru">Внешне всё в порядке — а внутри напряжение и усталость?</h1>
@@ -119,6 +123,12 @@ html[data-active="ru"] .wrap[data-lang="ru"],html[data-active="es"] .wrap[data-l
         <li data-lang="es">sesiones desde 50 €</li>
         <li>Reset · метод Ф. Раферти</li>
       </ul>
+    </div>
+    <aside class="quote-card">
+      <blockquote data-lang="ru">«Сначала — вернуть человеку ресурс, а затем использовать его для качественных изменений в жизни».</blockquote>
+      <blockquote data-lang="es">«Primero — devolver el recurso a la persona y después usarlo para cambios reales en su vida».</blockquote>
+      <div class="who">Ольга Бычкова / Olga Bychkova</div>
+    </aside>
     </div>
   </div>
 
