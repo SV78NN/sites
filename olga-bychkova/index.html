@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ольга Бычкова — бизнес-психолог и телесный терапевт, Валенсия</title>
+<meta name="description" content="Ольга Бычкова — бизнес-психолог, телесный терапевт. Работа с напряжением, восстановление ресурса, стратегические сессии. Очно в Валенсии и онлайн. Русский, украинский.">
+<meta property="og:title" content="Ольга Бычкова — бизнес-психолог и телесный терапевт">
+<meta property="og:description" content="Вернуть ресурс, лёгкость и внутреннюю опору. Очно в Валенсии и онлайн.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#f7f3ee; --ink:#2b2622; --muted:#6f655c; --line:#e2d8cc;
+  --accent:#8a5a44; --accent-ink:#fff; --card:#fffdfa; --soft:#efe7dc;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(247,243,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{font-weight:700;letter-spacing:.2px;line-height:1.15}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.nav-links{display:flex;gap:18px;font-size:15px}
+.nav-links a{text-decoration:none;color:var(--muted)}
+.nav-links a:hover{color:var(--ink)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:transparent;padding:6px 11px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--ink);color:#fff}
+.hero{padding:64px 0 44px;border-bottom:1px solid var(--line)}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:0 0 18px;font-family:Georgia,"Times New Roman",serif;font-weight:600}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:720px;margin:0 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15.5px}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.facts li{background:var(--soft);border-radius:999px;padding:6px 13px;font-size:13.5px;color:var(--ink)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(24px,3.2vw,34px);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:640px}
+.grid{display:grid;gap:16px}
+.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.cols-3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .price{margin-top:14px;font-weight:700;font-size:20px;color:var(--ink)}
+.card .price small{font-weight:400;font-size:13px;color:var(--muted)}
+.list{margin:0;padding-left:0;list-style:none}
+.list li{position:relative;padding:0 0 12px 26px;color:var(--ink)}
+.list li::before{content:"";position:absolute;left:2px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 18px 50px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:15.5px}
+.about p{color:var(--ink);max-width:760px;margin:0 0 14px}
+.about p.muted{color:var(--muted)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.contact .card a{text-decoration:none;font-weight:600;font-size:18px;color:var(--accent)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:10px 0 0;color:var(--muted)}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+[data-lang]{display:none}
+html[data-active="ru"] [data-lang="ru"],html[data-active="es"] [data-lang="es"]{display:revert}
+html[data-active="ru"] .wrap[data-lang="ru"],html[data-active="es"] .wrap[data-lang="es"]{display:block}
+@media(max-width:640px){.nav-links{display:none}.hero{padding:40px 0 32px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <span data-lang="ru">Ольга Бычкова</span>
+      <span data-lang="es">Olga Bychkova</span>
+      <small data-lang="ru">бизнес-психолог · телесный терапевт</small>
+      <small data-lang="es">psicóloga de negocios · terapeuta corporal</small>
+    </div>
+    <nav class="nav-links">
+      <a href="#about" data-lang="ru">О себе</a>
+      <a href="#about" data-lang="es">Sobre mí</a>
+      <a href="#services" data-lang="ru">Услуги</a>
+      <a href="#services" data-lang="es">Servicios</a>
+      <a href="#contact" data-lang="ru">Контакты</a>
+      <a href="#contact" data-lang="es">Contacto</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Язык / Idioma">
+      <button id="btn-ru" class="on" onclick="setLang('ru')">RU</button>
+      <button id="btn-es" onclick="setLang('es')">ES</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow" data-lang="ru">Валенсия · очно и онлайн</span>
+      <span class="eyebrow" data-lang="es">Valencia · presencial y online</span>
+      <h1 data-lang="ru">Внешне всё в порядке — а внутри напряжение и усталость?</h1>
+      <h1 data-lang="es">¿Por fuera todo va bien, pero por dentro hay tensión y cansancio?</h1>
+      <p class="lead" data-lang="ru">Я помогаю вернуть ресурс, лёгкость и внутреннюю опору. Работаю с ментальным и физическим напряжением — в том числе с зажимом в челюсти — и со стратегией: от первой сессии до системного сопровождения.</p>
+      <p class="lead" data-lang="es">Te ayudo a recuperar tu energía, la ligereza y el apoyo interno. Trabajo con la tensión mental y física — incluida la mandíbula — y con la estrategia: desde una primera sesión hasta un acompañamiento sistémico.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://wa.me/34642946219" target="_blank" rel="noopener" data-lang="ru">Записаться в WhatsApp</a>
+        <a class="btn primary" href="https://wa.me/34642946219" target="_blank" rel="noopener" data-lang="es">Escribir por WhatsApp</a>
+        <a class="btn ghost" href="https://instagram.com/olga_bychkova_energy" target="_blank" rel="noopener">Instagram @olga_bychkova_energy</a>
+      </div>
+      <ul class="facts">
+        <li data-lang="ru">8+ лет практики</li>
+        <li data-lang="es">+8 años de práctica</li>
+        <li data-lang="ru">русский · украинский</li>
+        <li data-lang="es">ruso · ucraniano</li>
+        <li data-lang="ru">сессии от 50 €</li>
+        <li data-lang="es">sesiones desde 50 €</li>
+        <li>Reset · метод Ф. Раферти</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="who">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+      <h2 data-lang="ru">С чем приходят</h2>
+      <h2 data-lang="es">¿Con qué vienen?</h2>
+      <p class="sub" data-lang="ru">Ко мне приходят женщины и мужчины, которые живут в напряжении, усталости и внутреннем истощении — даже когда внешне всё «в порядке».</p>
+      <p class="sub" data-lang="es">A mí vienen mujeres y hombres que viven con tensión, cansancio y agotamiento interno, aunque por fuera todo parezca «estar bien».</p>
+      <div class="grid cols-2">
+        <ul class="list">
+          <li data-lang="ru">Постоянное внутреннее напряжение и усталость</li>
+          <li data-lang="es">Tensión interna constante y cansancio</li>
+          <li data-lang="ru">В неопределённости трудно ясно мыслить и принимать решения</li>
+          <li data-lang="es">En la incertidumbre cuesta pensar con claridad y decidir</li>
+          <li data-lang="ru">Напряжены шея, лицо и челюсть; часто сжимаете челюсть</li>
+          <li data-lang="es">Tensión en cuello, rostro y mandíbula; aprietas los dientes</li>
+        </ul>
+        <ul class="list">
+          <li data-lang="ru">Нужна поддержка в ходе другой работы — восстановить силы и устойчивость</li>
+          <li data-lang="es">Necesitas apoyo durante otro proceso: recuperar fuerzas y estabilidad</li>
+          <li data-lang="ru">Нужна не разовая консультация, а системная работа</li>
+          <li data-lang="es">No buscas una consulta puntual, sino un trabajo sistémico</li>
+          <li data-lang="ru">Вы предприниматель или эксперт и хотите стратегию для новых действий</li>
+          <li data-lang="es">Eres emprendedor o profesional y quieres estrategia para actuar</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div id="how">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+      <h2 data-lang="ru">Как проходит работа</h2>
+      <h2 data-lang="es">Cómo es el trabajo</h2>
+      <p class="sub" data-lang="ru">Сначала — вернуть человеку ресурс, затем использовать его для качественных изменений в жизни. Формат и продолжительность определяются индивидуально.</p>
+      <p class="sub" data-lang="es">Primero — devolver el recurso a la persona, y después usarlo para cambios reales en su vida. El formato y la duración se definen de forma individual.</p>
+      <ol class="steps">
+        <li><b data-lang="ru">Работа с телом</b><b data-lang="es">Trabajo con el cuerpo</b><span data-lang="ru">Снимаем накопленное физическое и эмоциональное напряжение, освобождаем тело и возвращаем ресурс.</span><span data-lang="es">Liberamos la tensión física y emocional acumulada y recuperamos el recurso.</span></li>
+        <li><b data-lang="ru">Энергетическая поддержка</b><b data-lang="es">Apoyo energético</b><span data-lang="ru">Энергосеансы помогают поддерживать устойчивость и состояние в процессе работы.</span><span data-lang="es">Las sesiones energéticas ayudan a mantener la estabilidad durante el proceso.</span></li>
+        <li><b data-lang="ru">Стратегическая сессия</b><b data-lang="es">Sesión estratégica</b><span data-lang="ru">Определяем ключевые задачи, точки роста и направление дальнейших изменений.</span><span data-lang="es">Definimos las tareas clave, los puntos de crecimiento y el rumbo de los cambios.</span></li>
+        <li><b data-lang="ru">Стратегические и коучинговые сессии</b><b data-lang="es">Sesiones estratégicas y de coaching</b><span data-lang="ru">Работаем с мышлением, целями, решениями и реализацией.</span><span data-lang="es">Trabajamos con la mentalidad, los objetivos, las decisiones y su puesta en marcha.</span></li>
+        <li><b data-lang="ru">Усиление предпринимательского мышления</b><b data-lang="es">Mentalidad emprendedora</b><span data-lang="ru">Развиваем стратегическое видение и способность действовать из позиции роста.</span><span data-lang="es">Desarrollamos la visión estratégica y la capacidad de actuar desde la posición de crecimiento.</span></li>
+        <li><b data-lang="ru">Индивидуальное сопровождение — 3 / 6 / 12 месяцев</b><b data-lang="es">Acompañamiento individual — 3 / 6 / 12 meses</b><span data-lang="ru">Комплексная работа с телом, энергетическим состоянием, мышлением, стратегией и реализацией.</span><span data-lang="es">Trabajo integral con el cuerpo, el estado energético, la mentalidad, la estrategia y la acción.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="services">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+      <h2 data-lang="ru">Услуги и цены</h2>
+      <h2 data-lang="es">Servicios y precios</h2>
+      <p class="sub" data-lang="ru">Очно в Валенсии и онлайн. Общение на русском и украинском.</p>
+      <p class="sub" data-lang="es">Presencial en Valencia y online. Atención en ruso y ucraniano.</p>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3 data-lang="ru">Телесная терапия · стратегическая или коучинговая сессия · психологическая консультация</h3>
+          <h3 data-lang="es">Terapia corporal · sesión estratégica o de coaching · consulta psicológica</h3>
+          <p data-lang="ru">Для предпринимателей, экспертов и всех, кто живёт в напряжении. Расслабление, перезагрузка нервной и мышечной системы, стратегия для новых действий.</p>
+          <p data-lang="es">Para emprendedores, profesionales y para quien vive en tensión. Relajación, reinicio del sistema nervioso y muscular, estrategia para nuevas acciones.</p>
+          <div class="price"><span data-lang="ru">от 50 €</span><span data-lang="es">desde 50 €</span></div>
+        </div>
+        <div class="card">
+          <h3 data-lang="ru">Индивидуальное сопровождение 3, 6 или 12 месяцев</h3>
+          <h3 data-lang="es">Acompañamiento individual 3, 6 o 12 meses</h3>
+          <p data-lang="ru">Тем, кому нужна системная работа, а не разовая сессия. Очно в Валенсии и онлайн.</p>
+          <p data-lang="es">Para quien busca un trabajo sistémico y no una sesión puntual. Presencial en Valencia y online.</p>
+          <div class="price"><span data-lang="ru">по запросу</span><span data-lang="es">a consultar</span></div>
+        </div>
+        <div class="card">
+          <h3 data-lang="ru">Энергосеанс онлайн</h3>
+          <h3 data-lang="es">Sesión energética online</h3>
+          <p data-lang="ru">Тем, кто чувствует усталость и истощение и хочет восстановить ресурс, в том числе в процессе другой работы.</p>
+          <p data-lang="es">Para quien siente cansancio y agotamiento y quiere recuperar su energía, también durante otro proceso.</p>
+          <div class="price"><span data-lang="ru">по запросу</span><span data-lang="es">a consultar</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="about" class="about">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+      <h2 data-lang="ru">О себе</h2>
+      <h2 data-lang="es">Sobre mí</h2>
+      <p data-lang="ru">Магистр психологии, бизнес-психолог, коуч в системном подходе, специалист по психосоматике, гипнотерапевт и прогрессор космоэнергетики. В практике — более 8 лет.</p>
+      <p data-lang="es">Máster en Psicología, psicóloga de negocios, coach sistémico, especialista en psicosomática, hipnoterapeuta. Más de 8 años de práctica.</p>
+      <p class="muted" data-lang="ru">Отдельная часть моей телесной практики — работа с напряжением в челюстном суставе (Reset, метод Ф. Раферти): мягкие прикосновения по точкам, без боли и без слов.</p>
+      <p class="muted" data-lang="es">Parte especial de mi práctica corporal es el trabajo con la tensión de la articulación temporomandibular (Reset, método F. Rafferty): toques suaves, sin dolor y sin palabras.</p>
+      <p class="muted" data-lang="ru">Моя экспертиза — в соединении психологии, тела, энергии и стратегии.</p>
+      <p class="muted" data-lang="es">Mi experiencia une la psicología, el cuerpo, la energía y la estrategia.</p>
+    </div>
+  </div>
+
+  <div id="faq" class="faq">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+      <h2 data-lang="ru">Частые вопросы</h2>
+      <h2 data-lang="es">Preguntas frecuentes</h2>
+      <details>
+        <summary data-lang="ru">В каком формате проходит работа?</summary>
+        <summary data-lang="es">¿En qué formato es el trabajo?</summary>
+        <p data-lang="ru">Очно в Валенсии и онлайн. Энергосеансы проходят онлайн. Формат и продолжительность определяются индивидуально.</p>
+        <p data-lang="es">Presencial en Valencia y online. Las sesiones energéticas son online. El formato y la duración se definen individualmente.</p>
+      </details>
+      <details>
+        <summary data-lang="ru">Что такое Reset?</summary>
+        <summary data-lang="es">¿Qué es el Reset?</summary>
+        <p data-lang="ru">Reset — телесная терапия, которая работает с челюстным суставом и жевательной мышцей через мягкие прикосновения по точкам. Это не массаж лица и не массаж тела: всё происходит без боли и без слов.</p>
+        <p data-lang="es">Reset es una terapia corporal que trabaja la articulación temporomandibular y el masetero mediante toques suaves. No es un masaje facial ni corporal: sin dolor y sin palabras.</p>
+      </details>
+      <details>
+        <summary data-lang="ru">Как записаться?</summary>
+        <summary data-lang="es">¿Cómo reservar?</summary>
+        <p data-lang="ru">Напишите в WhatsApp или Instagram @olga_bychkova_energy, коротко расскажите о задаче — я подскажу подходящий формат.</p>
+        <p data-lang="es">Escribe por WhatsApp o a Instagram @olga_bychkova_energy, cuéntame brevemente tu necesidad y te propondré el formato adecuado.</p>
+      </details>
+    </div>
+  </div>
+
+  <div id="contact">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px">
+      <h2 data-lang="ru">Контакты</h2>
+      <h2 data-lang="es">Contacto</h2>
+      <p class="sub" data-lang="ru">Очно в Валенсии, онлайн — из любой точки. Отвечаю в WhatsApp и Instagram.</p>
+      <p class="sub" data-lang="es">Presencial en Valencia, online desde cualquier lugar. Respondo por WhatsApp e Instagram.</p>
+      <div class="contact">
+        <div class="card">
+          <p style="margin-bottom:6px">WhatsApp</p>
+          <a href="https://wa.me/34642946219" target="_blank" rel="noopener">+34 642 946 219</a>
+        </div>
+        <div class="card">
+          <p style="margin-bottom:6px">Instagram</p>
+          <a href="https://instagram.com/olga_bychkova_energy" target="_blank" rel="noopener">@olga_bychkova_energy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-lang="ru">Ольга Бычкова · Валенсия · русский, украинский</span>
+    <span data-lang="es">Olga Bychkova · Valencia · ruso, ucraniano</span>
+    <span data-lang="ru">Демо-страница · пример оформления</span>
+    <span data-lang="es">Página de demostración</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  function setLang(l){
+    document.documentElement.setAttribute('data-active', l);
+    document.documentElement.lang = l;
+    document.getElementById('btn-ru').className = l==='ru'?'on':'';
+    document.getElementById('btn-es').className = l==='es'?'on':'';
+    try{localStorage.setItem('lang', l)}catch(e){}
+  }
+  window.setLang = setLang;
+  var saved = null;
+  try{ saved = localStorage.getItem('lang') }catch(e){}
+  var nav = (navigator.language||'ru').slice(0,2).toLowerCase();
+  setLang(saved || (nav==='es' ? 'es' : 'ru'));
+})();
+</script>
+</body>
+</html>
