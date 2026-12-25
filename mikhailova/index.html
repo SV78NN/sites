@@ -10,6 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sv78nn.github.io/sites/mikhailova/">
 <meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://sv78nn.github.io/sites/mikhailova/hero.jpg">
 <link rel="canonical" href="https://sv78nn.github.io/sites/mikhailova/">
 <style>
 :root{
@@ -82,7 +83,7 @@ html[data-active="ru"] [data-lang="ua"],html[data-active="ua"] [data-lang="ru"]{
       <small data-lang="ru">авторские походы · йога-туры</small>
       <small data-lang="ua">авторські походи · йога-тури</small>
     </div>
-    <nav class="nav-links" aria-label="Меню / Меню">
+    <nav class="nav-links" aria-label="Навигация">
       <a href="#services" data-lang="ru">Услуги</a>
       <a href="#services" data-lang="ua">Послуги</a>
       <a href="#contact" data-lang="ru">Контакты</a>
@@ -117,8 +118,8 @@ html[data-active="ru"] [data-lang="ua"],html[data-active="ua"] [data-lang="ru"]{
           <li data-lang="ua">Валенсія · онлайн</li>
           <li data-lang="ru">русский · украинский</li>
           <li data-lang="ua">російська · українська</li>
-          <li data-lang="ru">от 60 €</li>
-          <li data-lang="ua">від 60 €</li>
+          <li data-lang="ru">60 €</li>
+          <li data-lang="ua">60 €</li>
         </ul>
       </div>
       <div class="hero-photo">
@@ -162,7 +163,7 @@ html[data-active="ru"] [data-lang="ua"],html[data-active="ua"] [data-lang="ru"]{
             <h3 data-lang="ru">Девичник на яхте</h3>
             <h3 data-lang="ua">Дівич-вечір на яхті</h3>
             <p data-lang="ru">Для девушек и женщин, которые хотят красиво провести время, отдохнуть, пообщаться и получить яркие впечатления. Яхта в Valencia, до 10 человек, 2–3 часа.</p>
-            <p data-lang="ua">Для дівчат і жінок, які хочуть гарно провести час, відпочити, поспілкуватися та отримати яскраві враження. Яхта у Valencia, до 10 осіб, 2–3 години.</p>
+            <p data-lang="ua">Для дівчат і жінок, які хочуть гарно провести час, відпочити, поспілкуватися та отримати яскраві враження. Яхта у Валенсії, до 10 осіб, 2–3 години.</p>
             <span class="price">60 €</span>
           </div>
           <div class="card">
@@ -247,8 +248,8 @@ html[data-active="ru"] [data-lang="ua"],html[data-active="ua"] [data-lang="ru"]{
   <div class="wrap">
     <span data-lang="ru">Ольга Михайлова · Валенсия · русский, украинский</span>
     <span data-lang="ua">Ольга Михайлова · Валенсія · російська, українська</span>
-    <span data-lang="ru">Демо-страница · данные из карточки SunClub</span>
-    <span data-lang="ua">Демо-сторінка · дані з картки SunClub</span>
+    <span data-lang="ru">Ольга Михайлова · походы, путешествия, йога-туры</span>
+    <span data-lang="ua">Ольга Михайлова · походи, подорожі, йога-тури</span>
   </div>
 </footer>
 
@@ -280,7 +281,7 @@ html[data-active="ru"] [data-lang="ua"],html[data-active="ua"] [data-lang="ru"]{
   }
   function setLang(l){
     document.documentElement.setAttribute('data-active', l);
-    document.documentElement.lang = l;
+    document.documentElement.lang = (l==='ua'?'uk':l);
     var ru = document.getElementById('btn-ru'), ua = document.getElementById('btn-ua');
     ru.className = l==='ru'?'on':'';
     ua.className = l==='ua'?'on':'';
