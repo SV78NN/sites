@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ru" data-active="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лендинг для специалиста за 2 рабочих дня — от 150 €</title>
+<meta name="description" content="Одностраничный сайт на чистом коде: структура, текст, вёрстка, публикация. Демо до оплаты, оплата 50/50, срок 2 рабочих дня. От 150 €.">
+<meta property="og:title" content="PáginaLista — лендинг для специалиста за 2 рабочих дня">
+<meta property="og:description" content="Готовая страница на тестовом адресе до оплаты. Один язык — 150 €, два языка — 250 €, код ваш.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sv78nn.github.io/sites/paginalista/">
+<meta property="og:image" content="https://sv78nn.github.io/sites/paginalista/og.png">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sv78nn.github.io/sites/paginalista/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b2622'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23f7f3ee' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f7f3ee; --ink:#2b2622; --muted:#5e544c; --line:#e2d8cc;
+  --accent:#8a5a44; --accent-ink:#fff; --card:#fffdfa; --soft:#efe7dc;
+  --ok:#3f6b4f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+html[data-active="ru"] [data-lang="es"],html[data-active="es"] [data-lang="ru"]{display:none !important}
+header{position:sticky;top:0;z-index:50;background:rgba(247,243,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+.brand{font-weight:700;letter-spacing:.2px;line-height:1.15;text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px}
+.brand-mark{width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:Georgia,"Times New Roman",serif;font-size:20px;font-weight:700}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}
+.nav-links{display:flex;gap:18px;font-size:15px}
+.nav-links a{text-decoration:none;color:var(--muted);padding:6px 0}
+.nav-links a:hover{color:var(--ink)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:transparent;min-height:44px;min-width:50px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--ink);color:#fff}
+.lang button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15.5px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-align:center}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:#74493a;border-color:#74493a}
+.btn.small{padding:9px 15px;font-size:14.5px}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 18px;font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(24px,3.6vw,36px);line-height:1.15;margin:0 0 14px;font-family:Georgia,"Times New Roman",serif;font-weight:600;text-wrap:balance}
+h3{font-size:19px;margin:0 0 8px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:740px;margin:0 0 24px}
+.eyebrow{display:inline-block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.hero{padding:52px 0 44px}
+.hero .lead{margin-bottom:22px}
+.price-line{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:4px 0 6px}
+.price-big{font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,4vw,34px);font-weight:700}
+.price-note{color:var(--muted);font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14.5px;font-weight:600;line-height:1.3}
+.facts li span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:3px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:700;font-size:14px;margin-bottom:10px}
+.check{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px}
+.check li{padding-left:26px;position:relative}
+.check li:before{content:"";position:absolute;left:0;top:6px;width:12px;height:7px;border-left:2.5px solid var(--ok);border-bottom:2.5px solid var(--ok);transform:rotate(-45deg)}
+.check b{display:block}
+.check span{color:var(--muted);font-size:15px}
+.work-card{display:flex;flex-direction:column;gap:10px}
+.work-card .tag{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.work-card h3{margin:0}
+.work-card p{flex:1}
+.note{font-size:14px;color:var(--muted);margin:18px 0 0}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plan{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.plan.featured{border:2px solid var(--accent);box-shadow:0 8px 24px rgba(138,90,68,.10);margin:-2px 0}
+.plan .name{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.plan .amount{font-family:Georgia,"Times New Roman",serif;font-size:30px;font-weight:700;line-height:1.1}
+.plan .amount small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:14px;font-weight:400;color:var(--muted);margin-top:4px}
+.plan ul{list-style:none;margin:16px 0 20px;padding:0;flex:1}
+.plan li{padding:7px 0;border-top:1px solid var(--line);font-size:15.5px}
+.plan li:first-child{border-top:0}
+.steps{counter-reset:step;display:grid;gap:14px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.step .s-num{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-family:Georgia,"Times New Roman",serif;font-size:18px}
+.step p{margin:0;color:var(--muted);font-size:15.5px}
+.step h3{margin:0 0 4px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust .card{padding:18px}
+.trust h3{font-size:16.5px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+details summary{cursor:pointer;list-style:none;padding:16px 46px 16px 18px;font-weight:600;position:relative;min-height:44px;display:flex;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:400;color:var(--accent)}
+details[open] summary:after{content:"–"}
+details .a{padding:0 18px 18px;color:var(--muted);font-size:15.5px}
+details .a p{margin:0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.contact-links{display:flex;flex-direction:column;gap:10px}
+.card.fill{flex:1}
+.contact-links a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none;font-weight:600}
+.contact-links a:hover{border-color:var(--ink)}
+.contact-links small{color:var(--ink);font-weight:500;overflow-wrap:anywhere}
+.mini{list-style:none;margin:10px 0 12px;padding:0;font-size:15px;color:var(--muted)}
+.mini li{position:relative;padding-left:18px;margin-bottom:6px}
+.mini li:before{content:"";position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.card.fill p.note{margin-top:10px}
+form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+label{display:block;font-size:14px;color:var(--muted);margin:0 0 5px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);min-height:44px}
+textarea{min-height:92px;resize:vertical}
+.field{margin-bottom:14px}
+.form-note{font-size:13.5px;color:var(--muted);margin:12px 0 0}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+footer a{color:var(--muted)}
+.privacy{margin-top:26px;font-size:14px}
+.privacy summary{font-size:14.5px;padding:12px 40px 12px 16px}
+.privacy ol{margin:0;padding-left:0;list-style:none}
+.privacy li{margin-bottom:10px}
+.privacy b{color:var(--ink)}
+@media (max-width:860px){
+  .nav-links{display:none}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .work-card{grid-template-columns:1fr}
+  .prices{grid-template-columns:1fr}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .nav-right .btn.small{display:none}
+  .lang button{min-width:44px;padding:6px 11px}
+  .brand{gap:8px}
+  .brand-mark{width:30px;height:30px;font-size:18px}
+}
+@media (max-width:640px){
+  section{padding:40px 0}
+  .grid3,.grid2,.check{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .trust{grid-template-columns:1fr}
+  .brand small{display:none}
+  .nav{gap:8px}
+  .btn{padding:12px 16px}
+  .cta .btn{flex:1 1 100%}
+  .contact-links small{overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="PáginaLista">
+      <span class="brand-mark">P</span>
+      <span>PáginaLista
+        <small data-lang="ru">лендинги для специалистов</small>
+        <small data-lang="es">webs de una página para especialistas</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="Разделы / Secciones">
+      <a href="#who" data-lang="ru">Кому подходит</a>
+      <a href="#who" data-lang="es">Para quién</a>
+      <a href="#included" data-lang="ru">Что входит</a>
+      <a href="#included" data-lang="es">Qué incluye</a>
+      <a href="#work" data-lang="ru">Портфолио</a>
+      <a href="#work" data-lang="es">Trabajos</a>
+      <a href="#pricing" data-lang="ru">Цены</a>
+      <a href="#pricing" data-lang="es">Precios</a>
+      <a href="#process" data-lang="ru">Процесс</a>
+      <a href="#process" data-lang="es">Proceso</a>
+      <a href="#faq" data-lang="ru">Вопросы</a>
+      <a href="#faq" data-lang="es">Preguntas</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Язык / Idioma">
+        <button id="btn-ru" class="on" type="button" aria-pressed="true" onclick="setLang('ru')">RU</button>
+        <button id="btn-es" type="button" aria-pressed="false" onclick="setLang('es')">ES</button>
+      </div>
+      <a class="btn small primary" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener">
+        <span data-lang="ru">Написать</span><span data-lang="es">Escribir</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow" data-lang="ru">лендинг под ключ · RU / ES</span>
+    <span class="eyebrow" data-lang="es">web de una página llave en mano · RU / ES</span>
+    <h1 data-lang="ru">Одностраничный сайт для специалиста за 2 рабочих дня</h1>
+    <h1 data-lang="es">Web de una página para especialistas en 2 días laborables</h1>
+    <p class="lead" data-lang="ru">Структура, текст, вёрстка и публикация. Один файл на чистом HTML и CSS, без конструктора и подписок. Готовую страницу показываем на тестовом адресе до оплаты.</p>
+    <p class="lead" data-lang="es">Estructura, texto, maquetación y publicación. Un solo archivo en HTML y CSS puro, sin constructor ni suscripciones. Te enseñamos la página terminada en una dirección de prueba antes de pagar.</p>
+    <div class="price-line">
+      <span class="price-big" data-lang="ru">от 150&nbsp;€ / от 12&nbsp;000&nbsp;₽</span>
+      <span class="price-big" data-lang="es">desde 150&nbsp;€ / desde 12&nbsp;000&nbsp;₽</span>
+      <span class="price-note" data-lang="ru">базовая версия, один язык, 6–7 блоков</span>
+      <span class="price-note" data-lang="es">versión básica, un idioma, 6–7 bloques</span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#pricing" data-lang="ru">Смотреть цены</a>
+      <a class="btn primary" href="#pricing" data-lang="es">Ver precios</a>
+      <a class="btn" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="ru">Написать в Telegram</a>
+      <a class="btn" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="es">Escribir por Telegram</a>
+    </div>
+    <ul class="facts">
+      <li data-lang="ru">2 рабочих дня</li>
+      <li data-lang="es">2 días laborables</li>
+      <li data-lang="ru">Демо до оплаты</li>
+      <li data-lang="es">Demo antes de pagar</li>
+      <li data-lang="ru">Оплата 50/50</li>
+      <li data-lang="es">Pago 50/50</li>
+      <li data-lang="ru">Код и исходники у вас</li>
+      <li data-lang="es">Código y archivos tuyos</li>
+    </ul>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <h2 data-lang="ru">Кому подходит</h2>
+    <h2 data-lang="es">Para quién</h2>
+    <p class="lead" data-lang="ru">Мы делаем персональные страницы для тех, кто работает сам на себя. Не «сайты под всё» — одна страница с одним понятным предложением.</p>
+    <p class="lead" data-lang="es">Hacemos páginas personales para quien trabaja por su cuenta. No «webs para todo»: una página con una propuesta clara.</p>
+    <div class="grid3">
+      <div class="card">
+        <h3 data-lang="ru">Мастер и практик</h3>
+        <h3 data-lang="es">Terapeuta y practicante</h3>
+        <p data-lang="ru">Телесные и энергопрактики, массаж, работа с телом. Что за метод, как проходит сессия, цена и запись.</p>
+        <p data-lang="es">Terapias corporales, prácticas energéticas, masaje. Qué método es, cómo es la sesión, precio y reserva.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Психолог</h3>
+        <h3 data-lang="es">Psicólogo</h3>
+        <p data-lang="ru">С чем вы работаете, как проходит встреча, стоимость, как записаться. Без лишних разделов.</p>
+        <p data-lang="es">Con qué trabajas, cómo es la sesión, precio y cómo reservar. Sin secciones de relleno.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Косметология и эстетика</h3>
+        <h3 data-lang="es">Estética y cosmética</h3>
+        <p data-lang="ru">Услуги и цены, как проходит процедура, где принимаете, запись.</p>
+        <p data-lang="es">Servicios y precios, cómo es el tratamiento, dónde atiendes, reserva.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Репетитор</h3>
+        <h3 data-lang="es">Profesor particular</h3>
+        <p data-lang="ru">Предмет, формат занятий, стоимость, свободные часы. Коротко и по делу.</p>
+        <p data-lang="es">Materia, formato de las clases, precio, horarios disponibles. Corto y al grano.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Локальные услуги</h3>
+        <h3 data-lang="es">Servicios locales</h3>
+        <p data-lang="ru">Мастер, студия или сервис в вашем городе: что делаете, цена, район, контакт.</p>
+        <p data-lang="es">Taller, estudio o servicio en tu ciudad: qué haces, precio, zona, contacto.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Специалист из каталога без сайта</h3>
+        <h3 data-lang="es">Especialista de catálogo sin web</h3>
+        <p data-lang="ru">Карточка в каталоге есть, своей страницы нет. Собираем страницу по вашим материалам, ссылку можно давать где угодно.</p>
+        <p data-lang="es">Tienes ficha en el catálogo pero no página propia. La montamos con tus materiales y el enlace funciona fuera del catálogo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="included">
+  <div class="wrap">
+    <h2 data-lang="ru">Что входит</h2>
+    <h2 data-lang="es">Qué incluye</h2>
+    <p class="lead" data-lang="ru">Техническая часть одинаковая для всех пакетов. Отличаются объём, языки и число кругов правок.</p>
+    <p class="lead" data-lang="es">La parte técnica es la misma en todos los packs. Cambian el volumen, los idiomas y las rondas de cambios.</p>
+    <ul class="check">
+      <li>
+        <b data-lang="ru">Структура и текст</b><b data-lang="es">Estructura y texto</b>
+        <span data-lang="ru">Порядок блоков под задачу и продающий текст, написанный с нуля. Не шаблон и не пересказ визитки.</span>
+        <span data-lang="es">Orden de bloques según tu objetivo y texto de venta escrito desde cero. No es una plantilla ni el texto de tu tarjeta.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Чистый код</b><b data-lang="es">Código limpio</b>
+        <span data-lang="ru">Один <code>index.html</code>: HTML и CSS, без фреймворков, конструктора и подписок.</span>
+        <span data-lang="es">Un solo <code>index.html</code>: HTML y CSS, sin frameworks, sin constructor y sin suscripciones.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Mobile-first</b><b data-lang="es">Mobile-first</b>
+        <span data-lang="ru">Сначала телефон, потом десктоп. Кнопки и ссылки от 44&nbsp;px, проверка на ширине 375&nbsp;px и на компьютере.</span>
+        <span data-lang="es">Primero el móvil, después el escritorio. Botones y enlaces de 44&nbsp;px o más, comprobado a 375&nbsp;px y en ordenador.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Загрузка меньше секунды</b><b data-lang="es">Carga en menos de un segundo</b>
+        <span data-lang="ru">Без библиотек и тяжёлых скриптов. Страница быстро открывается на мобильной сети.</span>
+        <span data-lang="es">Sin librerías ni scripts pesados. La página abre rápido en red móvil.</span>
+      </li>
+      <li>
+        <b data-lang="ru">SEO-база</b><b data-lang="es">SEO básico</b>
+        <span data-lang="ru">title и description, Open Graph, Schema.org, sitemap.xml, favicon. База, а не обещание позиций в поиске.</span>
+        <span data-lang="es">title y description, Open Graph, Schema.org, sitemap.xml, favicon. Base, no promesa de posiciones en buscadores.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Документы для ЕС</b><b data-lang="es">Documentos para la UE</b>
+        <span data-lang="ru">Политика конфиденциальности и cookie-баннер по требованиям RGPD/GDPR.</span>
+        <span data-lang="es">Política de privacidad y banner de cookies según RGPD/GDPR.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Публикация и домен</b><b data-lang="es">Publicación y dominio</b>
+        <span data-lang="ru">Бесплатный хостинг или ваш, привязка домена, переключатель языков, если он входит в пакет.</span>
+        <span data-lang="es">Hosting gratuito o el tuyo, conexión del dominio y selector de idioma si está incluido en el pack.</span>
+      </li>
+      <li>
+        <b data-lang="ru">14 дней правок</b><b data-lang="es">14 días de ajustes</b>
+        <span data-lang="ru">После запуска — 14 дней мелких правок.</span>
+        <span data-lang="es">Después del lanzamiento, 14 días de pequeños cambios.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Исходники у вас</b><b data-lang="es">Los archivos son tuyos</b>
+        <span data-lang="ru">Код и все файлы передаём вам. Сайт остаётся вашим.</span>
+        <span data-lang="es">Te pasamos el código y todos los archivos. La web queda en tus manos.</span>
+      </li>
+      <li>
+        <b data-lang="ru">Ссылки и формы проверены</b><b data-lang="es">Enlaces y formularios comprobados</b>
+        <span data-lang="ru">Каждую кнопку, ссылку и форму открываем вручную до сдачи. Не «должно работать», а проверено.</span>
+        <span data-lang="es">Cada botón, enlace y formulario lo abrimos a mano antes de entregar. No es «debería funcionar»: está comprobado.</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<section id="work">
+  <div class="wrap">
+    <h2 data-lang="ru">Портфолио</h2>
+    <h2 data-lang="es">Trabajos</h2>
+    <p class="lead" data-lang="ru">Три опубликованные страницы. Ссылки живые: их можно открыть и посмотреть на телефоне.</p>
+    <p class="lead" data-lang="es">Tres páginas publicadas. Los enlaces están vivos: puedes abrirlos y mirarlos en el móvil.</p>
+    <div class="grid3">
+      <div class="card work-card">
+        <span class="tag">RU / ES · Valencia</span>
+        <h3>Ольга Бычкова</h3>
+        <p data-lang="ru">Бизнес-психолог и телесный терапевт. Двуязычная страница RU/ES с переключателем: метод, формат работы, цена от 50 €, запись. Адаптив, одна страница, без библиотек.</p>
+        <p data-lang="es">Psicóloga empresarial y terapeuta corporal. Página bilingüe RU/ES con selector: método, formato de trabajo, precio desde 50 €, reserva. Adaptada a móvil, una sola página, sin librerías.</p>
+        <a class="btn" href="https://sv78nn.github.io/sites/olga-bychkova/" target="_blank" rel="noopener" data-lang="ru">Открыть страницу</a>
+        <a class="btn" href="https://sv78nn.github.io/sites/olga-bychkova/" target="_blank" rel="noopener" data-lang="es">Ver la página</a>
+      </div>
+      <div class="card work-card">
+        <span class="tag">RU / UA · Valencia</span>
+        <h3>Ольга Михайлова</h3>
+        <p data-lang="ru">Авторские походы и йога-туры. Страница RU/UA с переключателем, галерея фотографий поездок, формат «девичник на яхте» от 60 €, контакты в кнопках. Адаптив, одна страница, без библиотек.</p>
+        <p data-lang="es">Rutas propias y viajes de yoga. Página RU/UA con selector, galería de fotos de los viajes, formato «despedida en velero» desde 60 €, contacto en botones. Adaptada a móvil, una sola página, sin librerías.</p>
+        <a class="btn" href="https://sv78nn.github.io/sites/mikhailova/" target="_blank" rel="noopener" data-lang="ru">Открыть страницу</a>
+        <a class="btn" href="https://sv78nn.github.io/sites/mikhailova/" target="_blank" rel="noopener" data-lang="es">Ver la página</a>
+      </div>
+      <div class="card work-card">
+        <span class="tag">RU · Valencia / online</span>
+        <h3>Елена Жевак</h3>
+        <p data-lang="ru">Финансовый ментор. Страница на русском: экспресс-консультация 60 €, галерея, блок услуг, контакты. Одна страница, лёгкий HTML, адаптив.</p>
+        <p data-lang="es">Mentora financiera. Página en ruso: consulta exprés 60 €, galería, bloque de servicios, contacto. Una página, HTML ligero, adaptada a móvil.</p>
+        <a class="btn" href="https://sv78nn.github.io/sites/elena-zhevak/" target="_blank" rel="noopener" data-lang="ru">Открыть страницу</a>
+        <a class="btn" href="https://sv78nn.github.io/sites/elena-zhevak/" target="_blank" rel="noopener" data-lang="es">Ver la página</a>
+      </div>
+    </div>
+    <p class="note" data-lang="ru">Это реальные опубликованные страницы, а не макеты. Отзывов, логотипов и статистики по числу работ здесь нет: мы их не публикуем.</p>
+    <p class="note" data-lang="es">Son páginas reales publicadas, no maquetas. Aquí no hay reseñas, logotipos ni estadísticas de número de trabajos: no las publicamos.</p>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2 data-lang="ru">Цены</h2>
+    <h2 data-lang="es">Precios</h2>
+    <p class="lead" data-lang="ru">Стоимость пакета известна до начала работ. Домен и хостинг — отдельно и прозрачно.</p>
+    <p class="lead" data-lang="es">El precio del pack se conoce antes de empezar. Dominio y hosting van aparte y con claridad.</p>
+    <div class="prices">
+      <div class="plan">
+        <div class="name" data-lang="ru">Базовая</div><div class="name" data-lang="es">Básica</div>
+        <div class="amount">150 €<small data-lang="ru">или 12 000 ₽</small><small data-lang="es">o 12 000 ₽</small></div>
+        <ul>
+          <li data-lang="ru">1 страница, 6–7 блоков</li><li data-lang="es">1 página, 6–7 bloques</li>
+          <li data-lang="ru">один язык: RU, ES или EN</li><li data-lang="es">un idioma: RU, ES o EN</li>
+          <li data-lang="ru">адаптив, проверено на 375 px и на десктопе</li><li data-lang="es">adaptada a móvil, comprobada a 375 px y en escritorio</li>
+          <li data-lang="ru">форма и кнопки в Telegram и на почту</li><li data-lang="es">formulario y botones a Telegram y correo</li>
+          <li data-lang="ru">SEO-база, публикация</li><li data-lang="es">SEO básico, publicación</li>
+          <li data-lang="ru">2 круга правок</li><li data-lang="es">2 rondas de cambios</li>
+          <li data-lang="ru">срок: 2 рабочих дня</li><li data-lang="es">plazo: 2 días laborables</li>
+        </ul>
+        <a class="btn" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="ru">Выбрать базовую</a>
+        <a class="btn" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="es">Quiero la básica</a>
+      </div>
+      <div class="plan featured">
+        <div class="name" data-lang="ru">Расширенная</div><div class="name" data-lang="es">Ampliada</div>
+        <div class="amount">250 €<small data-lang="ru">или 20 000 ₽</small><small data-lang="es">o 20 000 ₽</small></div>
+        <ul>
+          <li data-lang="ru">всё из базовой</li><li data-lang="es">todo lo de la básica</li>
+          <li data-lang="ru">второй язык с переключателем</li><li data-lang="es">segundo idioma con selector</li>
+          <li data-lang="ru">9–10 блоков</li><li data-lang="es">9–10 bloques</li>
+          <li data-lang="ru">галерея или портфолио</li><li data-lang="es">galería o portafolio</li>
+          <li data-lang="ru">аналитика: Яндекс Метрика или GA4</li><li data-lang="es">analítica: Yandex Metrica o GA4</li>
+          <li data-lang="ru">3 круга правок</li><li data-lang="es">3 rondas de cambios</li>
+          <li data-lang="ru">срок: 3–4 рабочих дня</li><li data-lang="es">plazo: 3–4 días laborables</li>
+        </ul>
+        <a class="btn primary" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="ru">Выбрать расширенную</a>
+        <a class="btn primary" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="es">Quiero la ampliada</a>
+      </div>
+      <div class="plan">
+        <div class="name" data-lang="ru">Индивидуально</div><div class="name" data-lang="es">A medida</div>
+        <div class="amount" data-lang="ru">от 400 €<small>от 32 000 ₽</small></div>
+        <div class="amount" data-lang="es">desde 400 €<small>desde 32 000 ₽</small></div>
+        <ul>
+          <li data-lang="ru">несколько страниц</li><li data-lang="es">varias páginas</li>
+          <li data-lang="ru">интеграции: CRM, оплата, запись</li><li data-lang="es">integraciones: CRM, pago, reservas</li>
+          <li data-lang="ru">тексты под задачу</li><li data-lang="es">textos a medida</li>
+          <li data-lang="ru">сколько нужно блоков — решаем вместе</li><li data-lang="es">los bloques que hagan falta, lo decidimos juntos</li>
+          <li data-lang="ru">поддержка после запуска по договорённости</li><li data-lang="es">soporte después del lanzamiento, según acuerdo</li>
+          <li data-lang="ru">срок: по оценке</li><li data-lang="es">plazo: según evaluación</li>
+        </ul>
+        <a class="btn" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="ru">Обсудить задачу</a>
+        <a class="btn" href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener" data-lang="es">Hablar del proyecto</a>
+      </div>
+    </div>
+    <p class="note" data-lang="ru">Домен — примерно 10–15 € в год, хостинг — 0 € (GitHub Pages). Домен оформляем на вас или ставим страницу на ваш хостинг.</p>
+    <p class="note" data-lang="es">El dominio cuesta unos 10–15 € al año y el hosting 0 € (GitHub Pages). El dominio se registra a tu nombre, o adaptamos la página a tu hosting actual.</p>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2 data-lang="ru">Как проходит работа</h2>
+    <h2 data-lang="es">Cómo funciona</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="s-num">1</div>
+        <div>
+          <h3 data-lang="ru">Бриф, 15 минут</h3><h3 data-lang="es">Briefing, 15 minutos</h3>
+          <p data-lang="ru">Пишете в Telegram или на почту либо отвечаете на короткий список вопросов: что за услуга, для кого, что должно быть на странице, есть ли тексты и фото.</p>
+          <p data-lang="es">Escribes por Telegram o correo o respondes a una lista corta de preguntas: qué servicio es, para quién, qué debe aparecer en la página, si tienes textos y fotos.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="s-num">2</div>
+        <div>
+          <h3 data-lang="ru">Материалы</h3><h3 data-lang="es">Materiales</h3>
+          <p data-lang="ru">Присылаете фото, цены, контакты и пожелания. Текст пишем мы: вам не нужно придумывать формулировки.</p>
+          <p data-lang="es">Envías fotos, precios, contacto y preferencias. El texto lo escribimos nosotros: no tienes que redactar nada.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="s-num">3</div>
+        <div>
+          <h3 data-lang="ru">Страница на тестовом адресе</h3><h3 data-lang="es">Página en dirección de prueba</h3>
+          <p data-lang="ru">Показываем готовую страницу на тестовом адресе, до оплаты. Смотрите на телефоне и на компьютере.</p>
+          <p data-lang="es">Te enseñamos la página terminada en una dirección de prueba, antes de pagar. Mírala en el móvil y en el ordenador.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="s-num">4</div>
+        <div>
+          <h3 data-lang="ru">Правки и оплата</h3><h3 data-lang="es">Cambios y pago</h3>
+          <p data-lang="ru">Вносим правки в рамках кругов, которые входят в пакет. Оплата 50/50: вторая половина — после публикации.</p>
+          <p data-lang="es">Aplicamos los cambios de las rondas incluidas en el pack. El pago es 50/50: la segunda mitad, después de la publicación.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="s-num">5</div>
+        <div>
+          <h3 data-lang="ru">Публикация на вашем домене</h3><h3 data-lang="es">Publicación en tu dominio</h3>
+          <p data-lang="ru">Переносим страницу на ваш домен, включаем SEO-базу, передаём исходники и 14 дней мелких правок.</p>
+          <p data-lang="es">Pasamos la página a tu dominio, activamos el SEO básico y te entregamos los archivos y 14 días de pequeños cambios.</p>
+        </div>
+      </div>
+    </div>
+    <p class="note" data-lang="ru">Сроки считаем с момента получения материалов: базовая — 2 рабочих дня, расширенная — 3–4 рабочих дня, индивидуальная задача — по оценке.</p>
+    <p class="note" data-lang="es">Los plazos cuentan desde que llegan los materiales: básica 2 días laborables, ampliada 3–4 días laborables, proyecto a medida según evaluación.</p>
+  </div>
+</section>
+
+<section id="trust">
+  <div class="wrap">
+    <h2 data-lang="ru">Почему нам можно доверять</h2>
+    <h2 data-lang="es">Por qué puedes confiar</h2>
+    <div class="trust">
+      <div class="card">
+        <h3 data-lang="ru">Демо до оплаты</h3><h3 data-lang="es">Demo antes de pagar</h3>
+        <p data-lang="ru">Сначала готовая страница на тестовом адресе, потом оплата. Решение принимаете, когда видите результат.</p>
+        <p data-lang="es">Primero la página terminada en una dirección de prueba, después el pago. Decides cuando lo ves.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Оплата 50/50</h3><h3 data-lang="es">Pago 50/50</h3>
+        <p data-lang="ru">Первая половина — до начала работы, вторая — после публикации.</p>
+        <p data-lang="es">La primera mitad, antes de empezar; la segunda, después de la publicación.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">Код, а не конструктор</h3><h3 data-lang="es">Código, no constructor</h3>
+        <p data-lang="ru">Сайт ваш: файлы, исходники, никакой подписки платформе.</p>
+        <p data-lang="es">La web es tuya: archivos, fuentes, sin suscripción a ninguna plataforma.</p>
+      </div>
+      <div class="card">
+        <h3 data-lang="ru">14 дней мелких правок</h3><h3 data-lang="es">14 días de pequeños cambios</h3>
+        <p data-lang="ru">После запуска остаёмся на связи две недели.</p>
+        <p data-lang="es">Después del lanzamiento seguimos disponibles dos semanas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap">
+    <h2 data-lang="ru">Вопросы</h2>
+    <h2 data-lang="es">Preguntas</h2>
+
+    <details open>
+      <summary data-lang="ru">Сколько времени займёт страница?</summary>
+      <summary data-lang="es">¿Cuánto tarda la página?</summary>
+      <div class="a">
+        <p data-lang="ru">Базовая — 2 рабочих дня с момента получения материалов, расширенная — 3–4 рабочих дня. Срок считаем от материалов, а не от первого сообщения: пока нет фото и фактов, вёрстку не начинаем. Индивидуальная задача — по оценке.</p>
+        <p data-lang="es">La básica, 2 días laborables desde que recibimos los materiales; la ampliada, 3–4 días laborables. El plazo cuenta desde los materiales, no desde el primer mensaje: sin fotos ni datos no empezamos. Un proyecto a medida se evalúa aparte.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary data-lang="ru">Нужно ли покупать домен и хостинг?</summary>
+      <summary data-lang="es">¿Hace falta comprar dominio y hosting?</summary>
+      <div class="a">
+        <p data-lang="ru">Домен — да, если его нет: примерно 10–15 € в год. Хостинг не нужен: GitHub Pages бесплатный, 0 €. Домен оформляем на вас, чтобы сайт был вашей собственностью. Если у вас уже есть хостинг, ставим страницу на него.</p>
+        <p data-lang="es">Dominio sí, si no tienes: unos 10–15 € al año. Hosting no: GitHub Pages es gratuito, 0 €. El dominio se registra a tu nombre para que la web sea tuya. Si ya tienes hosting, colocamos la página ahí.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary data-lang="ru">Почему не конструктор вроде Tilda?</summary>
+      <summary data-lang="es">¿Por qué no un constructor tipo Tilda?</summary>
+      <div class="a">
+        <p data-lang="ru">Конструктор — это подписка и платформа, из которой страницу трудно забрать. Мы отдаём один файл <code>index.html</code>: его можно открыть, перенести на любой хостинг и править без нас. Страница не зависит от чужого тарифа.</p>
+        <p data-lang="es">Un constructor es una suscripción y una plataforma de la que cuesta sacar la página. Nosotros entregamos un <code>index.html</code>: se abre, se mueve a cualquier hosting y se edita sin nosotros. La página no depende de la tarifa de nadie.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary data-lang="ru">Что нужно от меня?</summary>
+      <summary data-lang="es">¿Qué necesitas de mí?</summary>
+      <div class="a">
+        <p data-lang="ru">Фото, факты об услуге, цены, контакты и пожелания по записи. Тексты пишем мы. На бриф уходит около 15 минут.</p>
+        <p data-lang="es">Fotos, datos del servicio, precios, contacto y cómo quieres recibir las reservas. El texto lo escribimos nosotros. El briefing son unos 15 minutos.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary data-lang="ru">Сколько правок входит?</summary>
+      <summary data-lang="es">¿Cuántos cambios incluye?</summary>
+      <div class="a">
+        <p data-lang="ru">В базовой — 2 круга, в расширенной — 3. Круг — это один список замечаний, внесённый разом. После запуска — 14 дней мелких правок в обеих версиях.</p>
+        <p data-lang="es">2 rondas en la básica y 3 en la ampliada. Una ronda es una lista de comentarios aplicada de una vez. Después del lanzamiento, 14 días de pequeños cambios en los dos packs.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary data-lang="ru">В какой валюте и как оплатить?</summary>
+      <summary data-lang="es">¿En qué moneda y cómo se paga?</summary>
+      <div class="a">
+        <p data-lang="ru">Цена указана в евро и рублях: 150 € или 12 000 ₽, 250 € или 20 000 ₽, от 400 € или от 32 000 ₽. Оплата 50/50, вторая половина — после публикации. Способ оплаты согласуем в переписке.</p>
+        <p data-lang="es">El precio está en euros y en rublos: 150 € o 12 000 ₽, 250 € o 20 000 ₽, desde 400 € o desde 32 000 ₽. El pago es 50/50, la segunda mitad después de la publicación. El método de pago lo acordamos por mensaje.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary data-lang="ru">Можно сделать страницу на двух языках?</summary>
+      <summary data-lang="es">¿Se puede hacer la página en dos idiomas?</summary>
+      <div class="a">
+        <p data-lang="ru">Да. В базовой версии — один язык: русский, испанский или английский. В расширенной — второй язык с переключателем, это не отдельный проект. Третий язык — уже индивидуальная задача.</p>
+        <p data-lang="es">Sí. En la básica va un idioma: ruso, español o inglés. En la ampliada, el segundo idioma con selector: no es un proyecto aparte. Un tercer idioma ya es un proyecto a medida.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 data-lang="ru">Контакты</h2>
+    <h2 data-lang="es">Contacto</h2>
+    <p class="lead" data-lang="ru">Достаточно одного сообщения: что за услуга, город, есть ли фото. Ответим в Telegram или на почту и скажем, какой пакет подходит и сколько займёт работа.</p>
+    <p class="lead" data-lang="es">Basta con un mensaje: qué servicio es, la ciudad y si tienes fotos. Te contestamos por Telegram o correo y te decimos qué pack encaja y cuánto tiempo lleva.</p>
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener">
+          <span data-lang="ru">Telegram</span><span data-lang="es">Telegram</span>
+          <small>@agenthermes78_bot</small>
+        </a>
+        <a href="mailto:sv78nn@gmail.com">
+          <span data-lang="ru">Написать на почту</span><span data-lang="es">Escribir por correo</span>
+          <small>sv78nn@gmail.com</small>
+        </a>
+        <div class="card fill">
+          <h3 data-lang="ru">Что прислать в первом сообщении</h3>
+          <h3 data-lang="es">Qué enviar en el primer mensaje</h3>
+          <ul class="mini">
+            <li data-lang="ru">чем занимаетесь и в каком городе</li>
+            <li data-lang="es">a qué te dedicas y en qué ciudad</li>
+            <li data-lang="ru">есть ли фото, тексты, домен</li>
+            <li data-lang="es">si tienes fotos, textos, dominio</li>
+            <li data-lang="ru">что должно быть на странице</li>
+            <li data-lang="es">qué debe aparecer en la página</li>
+            <li data-lang="ru">сколько времени есть до запуска</li>
+            <li data-lang="es">cuánto tiempo tienes hasta el lanzamiento</li>
+          </ul>
+          <p class="note" data-lang="ru">Обычно отвечаем в тот же рабочий день и сразу говорим, какой пакет подходит.</p>
+          <p class="note" data-lang="es">Normalmente contestamos el mismo día laborable y te decimos de inmediato qué pack encaja.</p>
+        </div>
+      </div>
+      <form id="letter" novalidate>
+        <div class="field">
+          <label for="f-name" data-lang="ru">Как к вам обращаться</label>
+          <label for="f-name" data-lang="es">Cómo te llamas</label>
+          <input id="f-name" name="name" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-contact" data-lang="ru">Telegram или e-mail</label>
+          <label for="f-contact" data-lang="es">Telegram o correo</label>
+          <input id="f-contact" name="contact" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="f-service" data-lang="ru">Что за услуга и город</label>
+          <label for="f-service" data-lang="es">Servicio y ciudad</label>
+          <input id="f-service" name="service">
+        </div>
+        <div class="field">
+          <label for="f-have" data-lang="ru">Что уже есть: фото, тексты, домен</label>
+          <label for="f-have" data-lang="es">Qué tienes ya: fotos, textos, dominio</label>
+          <textarea id="f-have" name="have"></textarea>
+        </div>
+        <button class="btn primary" type="submit" data-lang="ru">Открыть письмо в почте</button>
+        <button class="btn primary" type="submit" data-lang="es">Abrir el correo en tu app</button>
+        <p class="form-note" data-lang="ru">Кнопка открывает ваш почтовый клиент с готовым письмом на sv78nn@gmail.com. Без вашего действия ничего не отправляется и не сохраняется.</p>
+        <p class="form-note" data-lang="es">El botón abre tu cliente de correo con el mensaje preparado a sv78nn@gmail.com. No se envía ni se guarda nada sin tu acción.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>PáginaLista · <span data-lang="ru">Сергей Волков</span><span data-lang="es">Sergey Volkov</span> · 2026</span>
+      <span>
+        <span data-lang="ru">Портфолио:</span><span data-lang="es">Trabajos:</span>
+        <a href="https://sv78nn.github.io/sites/olga-bychkova/" target="_blank" rel="noopener">Ольга Бычкова</a> ·
+        <a href="https://sv78nn.github.io/sites/mikhailova/" target="_blank" rel="noopener">Ольга Михайлова</a> ·
+        <a href="https://sv78nn.github.io/sites/elena-zhevak/" target="_blank" rel="noopener">Елена Жевак</a>
+      </span>
+      <span><a href="https://t.me/agenthermes78_bot" target="_blank" rel="noopener">Telegram</a> · <a href="mailto:sv78nn@gmail.com">sv78nn@gmail.com</a></span>
+    </div>
+
+    <details class="privacy" id="privacy">
+      <summary data-lang="ru">Политика конфиденциальности</summary>
+      <summary data-lang="es">Política de privacidad</summary>
+      <div class="a">
+        <div data-lang="ru">
+          <p><b>Коротко: мы получаем только то, что вы сами присылаете.</b></p>
+          <ol style="margin-top:10px">
+            <li><b>Какие данные.</b> Если вы пишете в Telegram или на почту, у нас остаётся ваш контакт (имя, Telegram, e-mail) и текст сообщения. Форма на сайте работает как mailto: письмо уходит с вашей почты, на сайте ничего не сохраняется.</li>
+            <li><b>Зачем.</b> Только чтобы ответить и обсудить работу. Не передаём контакты третьим лицам и не используем их для рассылок.</li>
+            <li><b>Cookie.</b> Страница не ставит аналитических и рекламных cookie. Технических cookie, без которых она не работает, тоже нет. Если аналитика (Яндекс Метрика или GA4) подключается на этапе проекта, она ставится только по согласованию и сопровождается cookie-баннером по требованиям RGPD/GDPR.</li>
+            <li><b>Сколько храним.</b> Пока идёт работа и переписка. По запросу удаляем раньше.</li>
+            <li><b>Удаление.</b> Напишите на sv78nn@gmail.com с любого адреса: удалим переписку и контакт и подтвердим удаление.</li>
+            <li><b>Кто отвечает за данные.</b> Сергей Волков, контакт: sv78nn@gmail.com.</li>
+          </ol>
+        </div>
+        <div data-lang="es">
+          <p><b>En corto: solo recibimos lo que tú nos envías.</b></p>
+          <ol style="margin-top:10px">
+            <li><b>Qué datos.</b> Si escribes por Telegram o correo, nos quedamos con tu contacto (nombre, Telegram, correo) y el texto del mensaje. El formulario de la web funciona como mailto: el correo sale de tu cuenta y no se guarda nada en la web.</li>
+            <li><b>Para qué.</b> Solo para responderte y hablar del proyecto. No cedemos tus datos a terceros ni los usamos para envíos comerciales.</li>
+            <li><b>Cookies.</b> La web no instala cookies analíticas ni publicitarias. Tampoco hay cookies técnicas sin las que la página no funcione. Si la analítica (Yandex Metrica o GA4) se conecta durante el proyecto, será solo con tu consentimiento y con banner de cookies según el RGPD.</li>
+            <li><b>Cuánto tiempo.</b> Mientras dure el proyecto y la conversación. Si lo pides antes, lo borramos.</li>
+            <li><b>Borrado.</b> Escribe a sv78nn@gmail.com desde cualquier dirección: borramos la conversación y el contacto y te lo confirmamos.</li>
+            <li><b>Responsable.</b> Sergey Volkov, contacto: sv78nn@gmail.com.</li>
+          </ol>
+        </div>
+      </div>
+    </details>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"PáginaLista","description":"Одностраничные сайты для специалистов: структура, текст, вёрстка и публикация. RU/ES.","url":"https://sv78nn.github.io/sites/paginalista/","email":"sv78nn@gmail.com","areaServed":["ES","RU"],"priceRange":"150 € – 400 €","makesOffer":[{"@type":"Offer","name":"Базовая","price":"150","priceCurrency":"EUR"},{"@type":"Offer","name":"Расширенная","price":"250","priceCurrency":"EUR"},{"@type":"Offer","name":"Индивидуально","priceSpecification":{"@type":"PriceSpecification","price":"400","priceCurrency":"EUR"}}]}
+</script>
+
+<script>
+(function(){
+  var META = {
+    ru: {
+      title: 'Лендинг для специалиста за 2 рабочих дня — от 150 €',
+      desc: 'Одностраничный сайт на чистом коде: структура, текст, вёрстка, публикация. Демо до оплаты, оплата 50/50, срок 2 рабочих дня. От 150 €.',
+      ogt: 'PáginaLista — лендинг для специалиста за 2 рабочих дня',
+      ogd: 'Готовая страница на тестовом адресе до оплаты. Один язык — 150 €, два языка — 250 €, код ваш.'
+    },
+    es: {
+      title: 'Web de una página para especialistas en 2 días — 150 €',
+      desc: 'Web de una página en código puro: estructura, texto, maquetación y publicación. Demo antes de pagar, pago 50/50, 2 días laborables. Desde 150 €.',
+      ogt: 'PáginaLista — web de una página para especialistas en 2 días laborables',
+      ogd: 'Página terminada en una dirección de prueba antes de pagar. Un idioma 150 €, dos idiomas 250 €, el código es tuyo.'
+    }
+  };
+  function setMeta(l){
+    var m = META[l]; if(!m) return;
+    document.title = m.title;
+    var d = document.querySelector('meta[name="description"]'); if(d) d.setAttribute('content', m.desc);
+    var ot = document.querySelector('meta[property="og:title"]'); if(ot) ot.setAttribute('content', m.ogt);
+    var od = document.querySelector('meta[property="og:description"]'); if(od) od.setAttribute('content', m.ogd);
+    var ol = document.querySelector('meta[property="og:locale"]'); if(ol) ol.setAttribute('content', l==='es'?'es_ES':'ru_RU');
+  }
+  function setLang(l){
+    document.documentElement.setAttribute('data-active', l);
+    document.documentElement.lang = l;
+    var ru = document.getElementById('btn-ru'), es = document.getElementById('btn-es');
+    ru.className = l==='ru'?'on':''; es.className = l==='es'?'on':'';
+    ru.setAttribute('aria-pressed', l==='ru'?'true':'false');
+    es.setAttribute('aria-pressed', l==='es'?'true':'false');
+    setMeta(l);
+    try{localStorage.setItem('pl-lang', l)}catch(e){}
+  }
+  window.setLang = setLang;
+  try{
+    var saved = localStorage.getItem('pl-lang');
+    if(saved === 'es') setLang('es');
+  }catch(e){}
+
+  var form = document.getElementById('letter');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var lang = document.documentElement.getAttribute('data-active') || 'ru';
+    var v = function(id){ return (document.getElementById(id).value || '').trim(); };
+    var lines = lang === 'es'
+      ? ['Nombre: ' + v('f-name'), 'Contacto: ' + v('f-contact'), 'Servicio y ciudad: ' + v('f-service'), '', 'Qué tengo: ' + v('f-have')]
+      : ['Имя: ' + v('f-name'), 'Контакт: ' + v('f-contact'), 'Услуга и город: ' + v('f-service'), '', 'Что уже есть: ' + v('f-have')];
+    var subject = lang === 'es'
+      ? 'PáginaLista — web de una página' + (v('f-service') ? ' (' + v('f-service') + ')' : '')
+      : 'PáginaLista — лендинг' + (v('f-service') ? ' (' + v('f-service') + ')' : '');
+    window.location.href = 'mailto:sv78nn@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+  });
+})();
+</script>
+</body>
+</html>
